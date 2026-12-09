@@ -1,0 +1,486 @@
+{
+  "title": "시흥동 817번지 일대 가로주택정비사업 사업시행계획인가 이후 착공까지 / 각종평가 및 인증 일정표",
+  "date": "2026-08-06",
+  "memo": "※ 본 일정은 1차 경미한 변경 시 대지 측량면적을 반영한 기준이며, 추후 대지 측량면적을 반영할 경우 정비계획 변경(1회)이 필요하여 추가 일정이 소요됩니다.\n※ 시공사 협의 과정에서 정비계획 변경 또는 재심의가 필요한 사항이 발생할 경우 일정이 변경될 수 있습니다.\n※ 본 일정은 조합 및 시공사와의 협의를 거쳐 확정될 예정이며, 사업진행과정에 따라 변동될 수 있습니다.",
+  "zoom": 28,
+  "rowHeight": 46,
+  "barPad": 14,
+  "legendItems": [],
+  "milestones": [
+    {
+      "id": "ms817_1",
+      "name": "총회용 개요 완료",
+      "date": "2027-07-01",
+      "color": "#DD2222"
+    },
+    {
+      "id": "ms817_2",
+      "name": "착공 접수 및 분양개시",
+      "date": "2027-11-15",
+      "color": "#226622"
+    }
+  ],
+  "rows": [
+    {
+      "type": "group",
+      "id": "g817_01",
+      "name": "조합",
+      "anchor": "free",
+      "abs": 90,
+      "dep": "",
+      "msref": "",
+      "offset": 0,
+      "emph": "none",
+      "emphColor": "#ff8c00",
+      "phases": [
+        {
+          "name": "이주",
+          "dur": 35,
+          "color": "pink",
+          "textColor": "#ffffff"
+        },
+        {
+          "name": "철거",
+          "dur": 18,
+          "color": "pink",
+          "textColor": "#ffffff",
+          "pattern": "dots"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "g817_02",
+      "name": "정비",
+      "anchor": "free",
+      "abs": 125,
+      "dep": "",
+      "msref": "",
+      "offset": 0,
+      "emph": "none",
+      "emphColor": "#ff8c00",
+      "phases": [
+        {
+          "name": "총회 준비",
+          "dur": 9,
+          "color": "purple",
+          "textColor": "#ffffff"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "g817_03",
+      "name": "도시",
+      "anchor": "free",
+      "abs": 86,
+      "dep": "",
+      "msref": "",
+      "offset": 0,
+      "emph": "none",
+      "emphColor": "#ff8c00",
+      "phases": [
+        {
+          "name": "도시심의",
+          "dur": 9,
+          "color": "blue",
+          "textColor": "#ffffff"
+        },
+        {
+          "name": "고시",
+          "dur": 2,
+          "color": "blue",
+          "textColor": "#ffffff"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "g817_04",
+      "name": "건축",
+      "anchor": "free",
+      "abs": 97,
+      "dep": "",
+      "msref": "",
+      "offset": 0,
+      "emph": "none",
+      "emphColor": "#ff8c00",
+      "phases": [
+        {
+          "name": "설계변경 1차 / 경미한 변경 1차",
+          "dur": 13,
+          "color": "orange",
+          "textColor": "#ffffff"
+        },
+        {
+          "name": "전 공종 도면 수정",
+          "dur": 24,
+          "color": "orange",
+          "textColor": "#ffffff",
+          "pattern": "vline"
+        },
+        {
+          "name": "설계변경 2차(관리처분 포함)",
+          "dur": 13,
+          "color": "orange",
+          "textColor": "#ffffff"
+        },
+        {
+          "name": "공람공고",
+          "dur": 2,
+          "color": "orange",
+          "textColor": "#ffffff"
+        }
+      ]
+    },
+    {
+      "type": "sep",
+      "id": "s817_1",
+      "label": "",
+      "color": "#557799"
+    },
+    {
+      "type": "group",
+      "id": "g817_05",
+      "name": "토목(지하안전평가·굴토)",
+      "anchor": "free",
+      "abs": 97,
+      "dep": "",
+      "msref": "",
+      "offset": 0,
+      "emph": "none",
+      "emphColor": "#ff8c00",
+      "phases": [
+        {
+          "name": "지하안전평가 심의 및 보완",
+          "dur": 15,
+          "color": "yellow",
+          "textColor": "#ffffff"
+        },
+        {
+          "name": "굴토 심의 및 보완",
+          "dur": 13,
+          "color": "yellow",
+          "textColor": "#ffffff",
+          "pattern": "vline"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "g817_06",
+      "name": "구조심의",
+      "anchor": "free",
+      "abs": 82,
+      "dep": "",
+      "msref": "",
+      "offset": 0,
+      "emph": "none",
+      "emphColor": "#ff8c00",
+      "phases": [
+        {
+          "name": "기초 계산",
+          "dur": 4,
+          "color": "teal",
+          "textColor": "#ffffff",
+          "pattern": "dots"
+        },
+        {
+          "name": "풍동실험",
+          "dur": 6,
+          "color": "teal",
+          "textColor": "#ffffff"
+        },
+        {
+          "name": "구조계산서 작성",
+          "dur": 12,
+          "color": "teal",
+          "textColor": "#ffffff"
+        },
+        {
+          "name": "도면 작성",
+          "dur": 6,
+          "color": "teal",
+          "textColor": "#ffffff"
+        },
+        {
+          "name": "구조 심의 및 보완",
+          "dur": 11,
+          "color": "teal",
+          "textColor": "#ffffff",
+          "pattern": "vline"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "g817_07",
+      "name": "시공사 협상",
+      "anchor": "free",
+      "abs": 110,
+      "dep": "",
+      "msref": "",
+      "offset": 0,
+      "emph": "none",
+      "emphColor": "#ff8c00",
+      "phases": [
+        {
+          "name": "시공사 조합 협상 및 변경사항 검토",
+          "dur": 13,
+          "color": "red",
+          "textColor": "#ffffff"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "g817_08",
+      "name": "시공사 착공 준비",
+      "anchor": "free",
+      "abs": 140,
+      "dep": "",
+      "msref": "",
+      "offset": 0,
+      "emph": "none",
+      "emphColor": "#ff8c00",
+      "phases": [
+        {
+          "name": "안전계획서 및 서류",
+          "dur": 9,
+          "color": "red",
+          "textColor": "#ffffff"
+        },
+        {
+          "name": "분양 전 설계변경 1회",
+          "dur": 9,
+          "color": "red",
+          "textColor": "#ffffff",
+          "pattern": "dots"
+        }
+      ]
+    },
+    {
+      "type": "sep",
+      "id": "s817_2",
+      "label": "",
+      "color": "#557799"
+    },
+    {
+      "type": "group",
+      "id": "g817_09",
+      "name": "녹색·제로에너지 예비인증",
+      "anchor": "free",
+      "abs": 127,
+      "dep": "",
+      "msref": "",
+      "offset": 0,
+      "emph": "none",
+      "emphColor": "#ff8c00",
+      "phases": [
+        {
+          "name": "예비인증",
+          "dur": 13,
+          "color": "green",
+          "textColor": "#ffffff"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "g817_10",
+      "name": "결로인증",
+      "anchor": "free",
+      "abs": 131,
+      "dep": "",
+      "msref": "",
+      "offset": 0,
+      "emph": "none",
+      "emphColor": "#ff8c00",
+      "phases": [
+        {
+          "name": "결로인증",
+          "dur": 9,
+          "color": "green",
+          "textColor": "#ffffff"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "g817_11",
+      "name": "문화재지표조사",
+      "anchor": "free",
+      "abs": 138,
+      "dep": "",
+      "msref": "",
+      "offset": 0,
+      "emph": "none",
+      "emphColor": "#ff8c00",
+      "phases": [
+        {
+          "name": "착공 전까지 완료",
+          "dur": 11,
+          "color": "gray",
+          "textColor": "#ffffff"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "g817_12",
+      "name": "사후환경영향조사",
+      "anchor": "free",
+      "abs": 127,
+      "dep": "",
+      "msref": "",
+      "offset": 0,
+      "emph": "none",
+      "emphColor": "#ff8c00",
+      "phases": [
+        {
+          "name": "사후환경영향조사 실시",
+          "dur": 9,
+          "color": "green",
+          "textColor": "#ffffff",
+          "pattern": "dots"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "g817_13",
+      "name": "석면 조사",
+      "anchor": "free",
+      "abs": 127,
+      "dep": "",
+      "msref": "",
+      "offset": 0,
+      "emph": "none",
+      "emphColor": "#ff8c00",
+      "phases": [
+        {
+          "name": "석면 조사",
+          "dur": 16,
+          "color": "gray",
+          "textColor": "#ffffff"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "g817_14",
+      "name": "석면해체·측정·감리",
+      "anchor": "free",
+      "abs": 131,
+      "dep": "",
+      "msref": "",
+      "offset": 0,
+      "emph": "none",
+      "emphColor": "#ff8c00",
+      "phases": [
+        {
+          "name": "석면해체 및 측정·감리",
+          "dur": 12,
+          "color": "gray",
+          "textColor": "#ffffff",
+          "pattern": "vline"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "g817_15",
+      "name": "교통영향평가",
+      "anchor": "free",
+      "abs": 101,
+      "dep": "",
+      "msref": "",
+      "offset": 0,
+      "emph": "none",
+      "emphColor": "#ff8c00",
+      "phases": [
+        {
+          "name": "교통영향평가 변경",
+          "dur": 5,
+          "color": "blue",
+          "textColor": "#ffffff"
+        }
+      ]
+    }
+  ],
+  "pointers": [
+    {
+      "id": "pt817_1",
+      "label": "이주 개시",
+      "absWeek": 90,
+      "gid": "g817_01",
+      "pos": "above",
+      "color": "#dd4444"
+    },
+    {
+      "id": "pt817_2",
+      "label": "총회 개최",
+      "absWeek": 134,
+      "gid": "g817_02",
+      "pos": "above",
+      "color": "#dd4444"
+    },
+    {
+      "id": "pt817_3",
+      "label": "정비계획 심의",
+      "absWeek": 95,
+      "gid": "g817_03",
+      "pos": "below",
+      "color": "#dd4444"
+    },
+    {
+      "id": "pt817_4",
+      "label": "경미한 1차변경 접수",
+      "absWeek": 97,
+      "gid": "g817_04",
+      "pos": "below",
+      "color": "#dd4444"
+    },
+    {
+      "id": "pt817_5",
+      "label": "총회 자료 전달",
+      "absWeek": 129,
+      "gid": "g817_04",
+      "pos": "below",
+      "color": "#dd4444"
+    },
+    {
+      "id": "pt817_6",
+      "label": "사업계획 변경 2차 접수",
+      "absWeek": 134,
+      "gid": "g817_04",
+      "pos": "above",
+      "color": "#dd4444"
+    },
+    {
+      "id": "pt817_7",
+      "label": "굴토 심의 개최",
+      "absWeek": 123,
+      "gid": "g817_05",
+      "pos": "above",
+      "color": "#dd4444"
+    },
+    {
+      "id": "pt817_8",
+      "label": "구조 심의 개최",
+      "absWeek": 121,
+      "gid": "g817_06",
+      "pos": "above",
+      "color": "#dd4444"
+    },
+    {
+      "id": "pt817_9",
+      "label": "조합 협상 완료",
+      "absWeek": 123,
+      "gid": "g817_07",
+      "pos": "above",
+      "color": "#dd4444"
+    }
+  ],
+  "periodBlocks": []
+}
